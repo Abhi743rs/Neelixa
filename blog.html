@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blog — Neelixa Technologies</title>
+<meta name="description" content="Insights on web development, mobile apps, digital marketing, and technology trends from the Neelixa Technologies team.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div class="nav">
+    <a href="index.html" class="logo">
+    <img src="logo.png" alt="Neelixa Technologies Logo" </a>
+    <nav class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="about.html">About Us</a>
+    <div class="dropdown">
+      <a href="services.html">Services
+        <svg viewBox="0 0 12 8" fill="none"><path d="M1 1L6 6L11 1" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      </a>
+      <div class="dropdown-menu">
+      <a href="website-development.html">Website Development<span>→</span></a>
+      <a href="ecommerce-development.html">E-Commerce Development<span>→</span></a>
+      <a href="web-application-development.html">Web Application Development<span>→</span></a>
+      <a href="mobile-app-development.html">Mobile App Development<span>→</span></a>
+      <a href="digital-marketing.html">Digital Marketing<span>→</span></a>
+      <a href="ui-ux-design.html">UI/UX Design<span>→</span></a>
+      </div>
+    </div>
+    <a href="industries.html">Industries</a>
+    <a href="contact.html">Contact Us</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="contact.html" class="btn btn-dark">Enquire Now</a>
+      <button class="burger" aria-label="menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="wrap">
+    <div class="breadcrumb"><a href="index.html">Home</a> / Blog</div>
+    <h1>Insights &amp; Articles</h1>
+    <p>Tech tips, digital marketing advice and development best practices — from the Neelixa team.</p>
+  </div>
+</section>
+
+<section style="padding:40px 0 0;">
+  <div class="wrap">
+    <div class="blog-filter">
+      <button class="filter-btn active" data-filter="all">All Posts</button>
+      <button class="filter-btn" data-filter="web">Web Development</button>
+      <button class="filter-btn" data-filter="mobile">Mobile Apps</button>
+      <button class="filter-btn" data-filter="marketing">Digital Marketing</button>
+      <button class="filter-btn" data-filter="design">UI/UX Design</button>
+      <button class="filter-btn" data-filter="ecommerce">E-Commerce</button>
+    </div>
+  </div>
+</section>
+
+<section style="padding:40px 0 0;">
+  <div class="wrap">
+    <div class="blog-featured reveal">
+      <div class="blog-featured-img">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=80" alt="Website Development Best Practices 2026" onerror="this.parentElement.style.background='linear-gradient(135deg,#2F5BFF,#1FCB8F)'; this.remove();">
+        <span class="blog-tag-badge">Web Development</span>
+      </div>
+      <div class="blog-featured-body">
+        <div class="eyebrow">Featured Article</div>
+        <h2>10 Website Development Best Practices Every Business Should Know in 2026</h2>
+        <p>Your website is your most important digital asset. In 2026, the bar for speed, accessibility, and user experience has never been higher. We break down the top 10 practices every business should follow when building or rebuilding their site.</p>
+        <div class="blog-meta">
+          <img src="https://i.pravatar.cc/100?img=15" alt="Neelixa Team">
+          <div><b>Neelixa Team</b><span>June 20, 2026 · 8 min read</span></div>
+        </div>
+        <a href="#" class="btn btn-primary" style="margin-top:24px; width:fit-content;">Read Article →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">Latest Posts</div>
+      <h2>All Articles</h2>
+    </div>
+    <div class="blog-grid" id="blog-grid">
+
+      <article class="blog-card reveal" data-category="marketing">
+        <div class="blog-card-img">
+          <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=600&q=80" alt="SEO Tips 2026" onerror="this.parentElement.style.background='linear-gradient(135deg,#1FCB8F,#2F5BFF)'; this.remove();">
+          <span class="blog-tag-badge">Digital Marketing</span>
+        </div>
+        <div class="blog-card-body">
+          <h3>SEO in 2026: What Hyderabad Businesses Need to Know</h3>
+          <p>Local SEO has changed. With AI-powered search results and zero-click answers, businesses in Hyderabad need a smarter approach to rank and convert.</p>
+          <div class="blog-meta">
+            <img src="https://i.pravatar.cc/100?img=22" alt="Priya Sharma">
+            <div><b>Priya Sharma</b><span>June 15, 2026 · 6 min read</span></div>
+          </div>
+          <a href="#" class="blog-read-more">Read More →</a>
+        </div>
+      </article>
+
+      <article class="blog-card reveal" data-category="mobile">
+        <div class="blog-card-img">
+          <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=600&q=80" alt="React Native vs Flutter" onerror="this.parentElement.style.background='linear-gradient(135deg,#2F5BFF,#FFB020)'; this.remove();">
+          <span class="blog-tag-badge">Mobile Apps</span>
+        </div>
+        <div class="blog-card-body">
+          <h3>React Native vs Flutter: Which Should You Choose for Your App in 2026?</h3>
+          <p>Both frameworks are excellent — but the right choice depends on your team, timeline, and product goals. Here's a frank comparison to help you decide.</p>
+          <div class="blog-meta">
+            <img src="https://i.pravatar.cc/100?img=33" alt="Arjun Reddy">
+            <div><b>Arjun Reddy</b><span>June 10, 2026 · 7 min read</span></div>
+          </div>
+          <a href="#" class="blog-read-more">Read More →</a>
+        </div>
+      </article>
+
+      <article class="blog-card reveal" data-category="ecommerce">
+        <div class="blog-card-img">
+          <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=600&q=80" alt="Shopify vs WooCommerce" onerror="this.parentElement.style.background='linear-gradient(135deg,#FFB020,#2F5BFF)'; this.remove();">
+          <span class="blog-tag-badge">E-Commerce</span>
+        </div>
+        <div class="blog-card-body">
+          <h3>Shopify vs WooCommerce: Which Platform Is Right for Your Online Store?</h3>
+          <p>The platform you pick will shape your store's flexibility, cost, and growth ceiling. We've built on both — here's what we'd tell you over a cup of tea.</p>
+          <div class="blog-meta">
+            <img src="https://i.pravatar.cc/100?img=45" alt="Kavitha Yadav">
+            <div><b>Kavitha Yadav</b><span>June 5, 2026 · 5 min read</span></div>
+          </div>
+          <a href="#" class="blog-read-more">Read More →</a>
+        </div>
+      </article>
+
+      <article class="blog-card reveal" data-category="design">
+        <div class="blog-card-img">
+          <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=600&q=80" alt="UI/UX Design Trends 2026" onerror="this.parentElement.style.background='linear-gradient(135deg,#2F5BFF,#1FCB8F)'; this.remove();">
+          <span class="blog-tag-badge">UI/UX Design</span>
+        </div>
+        <div class="blog-card-body">
+          <h3>UI/UX Design Trends Dominating 2026: What to Build and What to Avoid</h3>
+          <p>From spatial interfaces to bento grids, design trends this year are split between experimentation and a return to clarity. Here's what's actually worth adopting.</p>
+          <div class="blog-meta">
+            <img src="https://i.pravatar.cc/100?img=18" alt="Sneha Patel">
+            <div><b>Sneha Patel</b><span>May 28, 2026 · 6 min read</span></div>
+          </div>
+          <a href="#" class="blog-read-more">Read More →</a>
+        </div>
+      </article>
+
+      <article class="blog-card reveal" data-category="web">
+        <div class="blog-card-img">
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=600&q=80" alt="WordPress vs Custom Development" onerror="this.parentElement.style.background='linear-gradient(135deg,#1FCB8F,#2F5BFF)'; this.remove();">
+          <span class="blog-tag-badge">Web Development</span>
+        </div>
+        <div class="blog-card-body">
+          <h3>WordPress vs Custom Development: Which Is Right for Your Business?</h3>
+          <p>This is one of the most common questions we hear from clients. The answer isn't always obvious — and it depends heavily on what you're actually building.</p>
+          <div class="blog-meta">
+            <img src="https://i.pravatar.cc/100?img=55" alt="Neelixa Team">
+            <div><b>Neelixa Team</b><span>May 20, 2026 · 5 min read</span></div>
+          </div>
+          <a href="#" class="blog-read-more">Read More →</a>
+        </div>
+      </article>
+
+      <article class="blog-card reveal" data-category="marketing">
+        <div class="blog-card-img">
+          <img src="https://images.unsplash.com/photo-1611926653458-09294b3142bf?auto=format&fit=crop&w=600&q=80" alt="Social Media Marketing" onerror="this.parentElement.style.background='linear-gradient(135deg,#FFB020,#1FCB8F)'; this.remove();">
+          <span class="blog-tag-badge">Digital Marketing</span>
+        </div>
+        <div class="blog-card-body">
+          <h3>How Small Businesses in Hyderabad Can Win With Social Media Marketing</h3>
+          <p>You don't need a massive budget to build a real social presence. Here's the strategy we use for local businesses that consistently generates enquiries.</p>
+          <div class="blog-meta">
+            <img src="https://i.pravatar.cc/100?img=37" alt="Mahesh Goud">
+            <div><b>Mahesh Goud</b><span>May 12, 2026 · 7 min read</span></div>
+          </div>
+          <a href="#" class="blog-read-more">Read More →</a>
+        </div>
+      </article>
+
+      <article class="blog-card reveal" data-category="web">
+        <div class="blog-card-img">
+          <img src="https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?auto=format&fit=crop&w=600&q=80" alt="Core Web Vitals" onerror="this.parentElement.style.background='linear-gradient(135deg,#2F5BFF,#FFB020)'; this.remove();">
+          <span class="blog-tag-badge">Web Development</span>
+        </div>
+        <div class="blog-card-body">
+          <h3>Core Web Vitals in 2026: A Plain-English Guide for Business Owners</h3>
+          <p>Google's Core Web Vitals directly affect how your site ranks. We explain what LCP, CLS, and INP actually mean — and how to fix them without touching a line of code.</p>
+          <div class="blog-meta">
+            <img src="https://i.pravatar.cc/100?img=12" alt="Ramesh Reddy">
+            <div><b>Ramesh Reddy</b><span>May 5, 2026 · 6 min read</span></div>
+          </div>
+          <a href="#" class="blog-read-more">Read More →</a>
+        </div>
+      </article>
+
+      <article class="blog-card reveal" data-category="ecommerce">
+        <div class="blog-card-img">
+          <img src="https://images.unsplash.com/photo-1472851294608-062f824d29cc?auto=format&fit=crop&w=600&q=80" alt="E-Commerce Conversion" onerror="this.parentElement.style.background='linear-gradient(135deg,#1FCB8F,#FFB020)'; this.remove();">
+          <span class="blog-tag-badge">E-Commerce</span>
+        </div>
+        <div class="blog-card-body">
+          <h3>5 Checkout Page Changes That Will Lift Your E-Commerce Conversion Rate</h3>
+          <p>Most stores lose buyers at checkout — not because of price, but because of friction. Here are five targeted changes we've made for clients that moved the numbers.</p>
+          <div class="blog-meta">
+            <img src="https://i.pravatar.cc/100?img=44" alt="Anusha Reddy">
+            <div><b>Anusha Reddy</b><span>April 28, 2026 · 5 min read</span></div>
+          </div>
+          <a href="#" class="blog-read-more">Read More →</a>
+        </div>
+      </article>
+
+      <article class="blog-card reveal" data-category="mobile">
+        <div class="blog-card-img">
+          <img src="https://images.unsplash.com/photo-1526498460520-4c246339dccb?auto=format&fit=crop&w=600&q=80" alt="App Store Optimisation" onerror="this.parentElement.style.background='linear-gradient(135deg,#2F5BFF,#1FCB8F)'; this.remove();">
+          <span class="blog-tag-badge">Mobile Apps</span>
+        </div>
+        <div class="blog-card-body">
+          <h3>App Store Optimisation (ASO): How to Get More Downloads Without Paying for Ads</h3>
+          <p>ASO is the SEO of app stores — and most app owners ignore it completely. We walk through the key levers that improve visibility and organic installs.</p>
+          <div class="blog-meta">
+            <img src="https://i.pravatar.cc/100?img=51" alt="Praveen Kumar">
+            <div><b>Praveen Kumar</b><span>April 20, 2026 · 6 min read</span></div>
+          </div>
+          <a href="#" class="blog-read-more">Read More →</a>
+        </div>
+      </article>
+
+    </div>
+
+    <div style="text-align:center; margin-top:50px;">
+      <button class="btn btn-dark" id="load-more-btn">Load More Articles</button>
+    </div>
+  </div>
+</section>
+
+<section style="padding:0 0 96px;">
+  <div class="wrap">
+    <div class="newsletter-box reveal">
+      <div>
+        <div class="eyebrow" style="color:var(--amber);">Stay Updated</div>
+        <h2>Get tech insights delivered to your inbox</h2>
+        <p>No spam. Just practical advice on web development, marketing, and growing your business online — once or twice a month.</p>
+      </div>
+      <div class="newsletter-form">
+        <input type="email" placeholder="Your email address" class="newsletter-input">
+        <button class="btn btn-primary" id="newsletter-btn">Subscribe →</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="cta reveal">
+    <div class="eyebrow">Let's Talk</div>
+    <h2>Looking for the best IT company in Hyderabad? Let's build your website, app, or marketing strategy together.</h2>
+    <div class="cta-actions">
+      <a href="tel:+919908061705" class="btn btn-primary" style="background:#fff; color:var(--signal);">Contact Us Today →</a>
+      <a href="mailto:info@neelixa.com" class="btn btn-ghost">Email Us</a>
+    </div>
+    <div class="phone">Call us: +91 99080 61705 · info@neelixa.com</div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a href="index.html" class="foot-logo"><span class="dot"></span> NEELIXA</a>
+        <p style="font-size:14px; max-width:320px;">NEELIXA TECHNOLOGIES is a Hyderabad-based IT software development company building websites, mobile apps, and digital marketing strategies that grow real businesses.</p>
+      </div>
+      <div>
+        <h5>Quick Links</h5>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="industries.html">Industries</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Get In Touch</h5>
+        <ul>
+          <li>+91 99080 61705</li>
+          <li>info@neelixa.com</li>
+          <li>Kukatpally, Hyderabad</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 NEELIXA TECHNOLOGIES. All Rights Reserved.</span>
+      <div>
+        <a href="contact.html">Terms</a><a href="contact.html">Privacy</a><a href="contact.html">Careers</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script>
+const filterBtns = document.querySelectorAll('.filter-btn');
+const blogCards = document.querySelectorAll('.blog-card');
+filterBtns.forEach(btn => {
+  btn.addEventListener('click', () => {
+    filterBtns.forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    const filter = btn.dataset.filter;
+    blogCards.forEach(card => {
+      card.style.display = (filter === 'all' || card.dataset.category === filter) ? '' : 'none';
+    });
+  });
+});
+const newsletterBtn = document.getElementById('newsletter-btn');
+if (newsletterBtn) {
+  newsletterBtn.addEventListener('click', () => {
+    const input = document.querySelector('.newsletter-input');
+    if (input && input.value.includes('@')) {
+      newsletterBtn.textContent = 'Subscribed ✓';
+      newsletterBtn.style.background = '#1FCB8F';
+      input.value = '';
+      setTimeout(() => { newsletterBtn.textContent = 'Subscribe →'; newsletterBtn.style.background = ''; }, 3000);
+    } else { input && input.focus(); }
+  });
+}
+const loadMoreBtn = document.getElementById('load-more-btn');
+if (loadMoreBtn) {
+  loadMoreBtn.addEventListener('click', () => {
+    loadMoreBtn.textContent = 'No more articles yet — check back soon!';
+    loadMoreBtn.disabled = true;
+    loadMoreBtn.style.opacity = '0.6';
+  });
+}
+</script>
+</body>
+</html>
